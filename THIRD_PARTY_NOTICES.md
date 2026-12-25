@@ -19,6 +19,15 @@ The program in `Driv3rVita.vpk` contains these libraries. Each keeps its own lic
 
 ## The LGPL libraries
 
+The port's own license (PolyForm Strict, LICENSE.md) covers only the port's own parts. It takes away none of the rights the
+licenses above give you: you may change these libraries, link the program with your changed versions for your own use, and
+examine the program to debug such changes. Our changes to vitaGL are under the LGPL 3.0 like vitaGL itself.
+
+**Files for relinking, on request.** If you received this release (v0.1.0-alpha), you can ask for the files needed to relink
+its program with your changed version of the LGPL libraries: the port's compiled object files, the linker settings and a
+short guide. Open an issue at https://github.com/elmnt22/vita-driv3r/issues. The offer covers this release and what is in
+it, and is valid for at least three years from the day of the release. The files are not part of the download.
+
 - vitaGL: our changes are in [third_party/driv3r-changes.patch](third_party/driv3r-changes.patch), for commit cdbba42.
 - FFmpeg: unchanged source; how it was built is in [third_party/CONFIGURE.md](third_party/CONFIGURE.md).
 - vitaShaRK, SceShaccCgExt and pthread-embedded: as they come with VitaSDK.

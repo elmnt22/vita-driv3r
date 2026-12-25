@@ -4,10 +4,10 @@ Required Notice: Copyright (c) 2026 @tbgports (https://github.com/elmnt22)
 Required Notice: Vita port by @tbgports. Official download: https://github.com/elmnt22
 
 What this license covers: only the parts that the port's author added, meaning
-the files written for the PS Vita port and the check program for players. Those
-parts are licensed under the PolyForm Noncommercial License 1.0.0 (full text
-below): you may use, change and share them for noncommercial purposes only.
-Commercial use is not permitted.
+the files written for the PS Vita port and the prep tool for players. Those
+parts are licensed under the PolyForm Strict License 1.0.0 (full text below):
+you may use them for noncommercial purposes. Changing them, passing on copies
+and commercial use are not permitted.
 
 What it does not cover:
 
@@ -16,17 +16,21 @@ What it does not cover:
   inside the VPK. They belong to their respective owners,
   and nothing here grants any right to them. You need your own legal copy of
   the game; its data files are not included.
-- Third-party libraries. They keep their own licenses, and nothing here limits
-  those: see THIRD_PARTY_NOTICES.md.
+- Third-party libraries, and our changes to vitaGL
+  (third_party/driv3r-changes.patch, under vitaGL's own LGPL 3.0). They keep
+  their own licenses, and nothing here takes away any right those give you: see
+  THIRD_PARTY_NOTICES.md. That includes changing the LGPL libraries, linking the
+  program with your changed versions for your own use, and examining the program
+  to debug such changes.
 
 This is an unofficial, fan-made port. It is not affiliated with or endorsed by
 the owners of the game.
 
 ---
 
-# PolyForm Noncommercial License 1.0.0
+# PolyForm Strict License 1.0.0
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+<https://polyformproject.org/licenses/strict/1.0.0>
 
 ## Acceptance
 
@@ -34,21 +38,7 @@ In order to get any license under these terms, you must agree to them as both st
 
 ## Copyright License
 
-The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
-
-## Distribution License
-
-The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
-
-## Notices
-
-You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
-
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
-
-## Changes and New Works License
-
-The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose, other than distributing the software or making changes or new works based on the software.
 
 ## Patent License
 

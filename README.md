@@ -67,14 +67,14 @@ What doesn't work well, or hasn't been tested, is under
 - **Your own copy of Driv3r for PC, European release, version 1.0.** The port is
   made from one `Driv3r.exe` only: **exactly 4,136,960 bytes** (CRC32
   `9B258660`). It needs that file on the Vita and won't start with another one.
-  The check program tells you whether yours is supported.
+  The prep tool tells you whether yours is supported.
   The disc and download versions have not been compared, so run the check before
   you copy anything.
 - The official **European Update** is recommended for the data files: that is
   what the port was tested with. The update may replace `Driv3r.exe`, so **keep
   a copy of the original exe before you update** and use that copy.
-- A Windows PC for the check program. It is optional; you can also copy the
-  files by hand.
+- A PC with Windows 10 or 11 for the prep tool. It is optional; you can also
+  copy the files by hand.
 
 ### Vita side
 
@@ -89,6 +89,8 @@ What doesn't work well, or hasn't been tested, is under
 ---
 
 ## What's in the download
+
+`Driv3rVitaPrep.zip` is the prep tool for your PC. It holds no game files.
 
 `Driv3rVita.vpk` contains:
 
@@ -106,42 +108,39 @@ without them.
 
 ## Installation
 
-### 1. Check your PC files
+### 1. Install the VPK
 
-Download **`Driv3rVitaPrep.exe`** from the
-[Releases](https://github.com/elmnt22/vita-driv3r/releases) page and start it.
-It needs no installing, and it only reads your game folder.
+Download **`Driv3rVita.vpk`** from the
+[Releases](https://github.com/elmnt22/vita-driv3r/releases) page and install it
+with VitaShell. It shows up as **Driv3r** (title ID `DRVR00003`).
 
-1. Pick the folder Driv3r is installed in.
-2. Press **Check my files**. It tells you whether your `Driv3r.exe` is the
-   supported version, and lists missing or damaged files. This takes a few
-   minutes.
+### 2. Check and copy the game
 
-### 2. Install the VPK
-
-Download `Driv3rVita.vpk` from the same page and install it with VitaShell. It
-shows up as **Driv3r** (title ID `DRVR00003`).
-
-### 3. Copy the game
-
-- **With the check program:** connect the Vita, switch on USB mode in VitaShell
-  (SELECT), press **Copy to the Vita or a folder** and pick the memory card's
-  drive. It copies what the port needs to `data/driv3r`, checks each file
-  afterwards, and leaves saves on the card alone. If it is stopped, start it
-  again and it goes on from there.
+- **With the prep tool:** download **`Driv3rVitaPrep.zip`** from the same page,
+  unpack the whole zip into a folder and start `Driv3r Vita Prep.exe`. Windows
+  may warn you, because the program isn't signed. It only reads your game folder.
+  1. **Game:** choose the folder Driv3r is installed in. The tool checks whether
+     your `Driv3r.exe` is the supported version, and whether files are missing or
+     damaged.
+  2. **Vita:** choose where the files go. For the memory card, connect the Vita
+     and switch on USB mode in VitaShell (SELECT). Wi-Fi works too, but is slower,
+     or pick a folder on the PC and copy it over yourself.
+  3. **Copy:** it copies what the port needs to `data/driv3r` and checks it. Saves
+     and settings already on the card stay as they are. If it is stopped, start it
+     again and it goes on from there.
 - **By hand:** copy the contents of your Driv3r folder (the one with
   `Driv3r.exe`, `Cities`, `FMV`, `Territory` and so on) to
   **`ux0:data/driv3r/`**. **Include `Driv3r.exe`.** The `.dll` files are not
   used. USB mode is much faster than FTP for the 4.8 GB.
 
-### 4. Play
+### 3. Play
 
 Start **Driv3r** from the LiveArea. The **first start takes longer**: the Vita
 prepares the shaders behind a progress screen, about a minute in our tests.
 Later starts reuse them.
 
-If a message about `Driv3r.exe` or missing game files appears, run the check
-program on your PC folder. The details are in `ux0:data/driv3r/log.txt`.
+If a message about `Driv3r.exe` or missing game files appears, run the prep
+tool on your PC folder. The details are in `ux0:data/driv3r/log.txt`.
 
 ---
 
@@ -217,6 +216,10 @@ and can be edited there.
   at all.
 - PS TV has not been tested.
 - Only the one European v1.0 `Driv3r.exe` is accepted.
+- The prep tool has been tested with pretend memory cards and Wi-Fi servers on a
+  PC, not yet with a real Vita.
+- If you stop a Wi-Fi copy, one unfinished file ending in `.part` stays on the
+  card until you carry on with the copy.
 - No online play.
 
 ---
@@ -264,11 +267,16 @@ Players don't need either.
 ## License
 
 The port's own parts are released under the
-**[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)**
-(see [LICENSE.md](LICENSE.md)): you may use, change and share them for
-noncommercial purposes. **Commercial use is not allowed.** If you share a copy
-or a changed version, keep the `Required Notice:` lines, which carry the credit
-and the official link. The license gives no rights to the game itself.
+**[PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0)**
+(see [LICENSE.md](LICENSE.md)). In plain words: you may use them for
+noncommercial purposes, such as playing at home. **Commercial use, changed
+versions and passing on copies are not allowed**; share the link to this page
+instead. The license gives no rights to the game itself.
 
-Open-source libraries inside the VPK keep their own licenses; see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Open-source libraries inside the VPK keep their own licenses, and our license
+takes away none of the rights those give you, such as changing the LGPL
+libraries; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). If you received
+this release (v0.1.0-alpha), you can ask for the files needed to relink it with
+your changed version of those libraries: open an
+[issue](https://github.com/elmnt22/vita-driv3r/issues). The offer is valid for at
+least three years from the day of the release.
