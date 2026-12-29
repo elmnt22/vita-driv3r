@@ -1,0 +1,62 @@
+name: Report a problem
+description: Crash, freeze, glitch, missing sound, slow spot, or trouble installing
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Get the log before you start the game again.** Every start writes a new `log.txt` over the old one.
+        In VitaShell, copy `ux0:data/driv3r/log.txt` to your PC (USB or FTP) and drag it into the box below. If there is a `crash.txt` that isn't empty, add that too.
+        Please don't upload game files or your save folder.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where, and what were you doing?
+      description: City, mission or Take a Ride, car or on foot, day or night. How long had you been playing? Does it happen every time?
+      placeholder: Take a Ride, Nice, by day, in a car, about 10 minutes in, police behind me
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - The game closed or crashed
+        - The game froze
+        - Graphics
+        - Sound, music or movies
+        - Controls
+        - Slow or stuttering
+        - Installing or the prep tool
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      description: From the Releases page. It is not in the log.
+      placeholder: v0.1.0-alpha
+    validations:
+      required: true
+  - type: input
+    id: vita
+    attributes:
+      label: Your Vita
+      description: Model and firmware, and whether you use overclock or other plugins
+      placeholder: PCH-2000, 3.65, no overclock
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log files
+      description: Drag log.txt (and crash.txt, if it isn't empty) in here. For the prep tool, a screenshot of its window.
+    validations:
+      required: true

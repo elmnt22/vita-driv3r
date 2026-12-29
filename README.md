@@ -64,15 +64,20 @@ What doesn't work well, or hasn't been tested, is under
 
 ### PC side
 
-- **Your own copy of Driv3r for PC, European release, version 1.0.** The port is
-  made from one `Driv3r.exe` only: **exactly 4,136,960 bytes** (CRC32
-  `9B258660`). It needs that file on the Vita and won't start with another one.
-  The prep tool tells you whether yours is supported.
-  The disc and download versions have not been compared, so run the check before
-  you copy anything.
-- The official **European Update** is recommended for the data files: that is
-  what the port was tested with. The update may replace `Driv3r.exe`, so **keep
-  a copy of the original exe before you update** and use that copy.
+- **Your own copy of Driv3r for PC, European release, version 1.0.** The port
+  needs its `Driv3r.exe` on the Vita, unchanged, and accepts two forms of it:
+  - **6,365,184 bytes** (CRC32 `1A82EDA7`): as the original disc installs it
+  - **4,136,960 bytes** (CRC32 `9B258660`)
+
+  Any other `Driv3r.exe` is refused. The prep tool tells you whether yours is
+  supported.
+- The official **European Update** is **optional**: a plain install from the disc
+  is enough. Most testing on the Vita was done with the updated game files. The
+  update **replaces `Driv3r.exe` with one the port can't use** (13,324,288
+  bytes). If you want its game files anyway, first copy the original to
+  `Driv3r 1.0.exe` in the same folder: the prep tool finds it there and copies
+  it to the Vita as `Driv3r.exe`. Already updated? Install the game from the disc
+  again, without the update, and use that folder.
 - A PC with Windows 10 or 11 for the prep tool. It is optional; you can also
   copy the files by hand.
 
@@ -83,8 +88,8 @@ What doesn't work well, or hasn't been tested, is under
 - **`libshacccg.suprx`** in `ur0:data/libshacccg.suprx`. The renderer
   compiles shaders on the console and needs it. Extract it with
   **ShaRKBR33D** if you don't have it.
-- About **5 GB** free on the memory card for the game data, plus some room
-  for the shader cache and saves.
+- About **5.5 GB** free on the memory card: 5.1 GB for the game data, plus some
+  room for the shader cache and saves.
 
 ---
 
@@ -119,19 +124,20 @@ with VitaShell. It shows up as **Driv3r** (title ID `DRVR00003`).
 - **With the prep tool:** download **`Driv3rVitaPrep.zip`** from the same page,
   unpack the whole zip into a folder and start `Driv3r Vita Prep.exe`. Windows
   may warn you, because the program isn't signed. It only reads your game folder.
-  1. **Game:** choose the folder Driv3r is installed in. The tool checks whether
+  1. **Game:** choose the folder Driv3r is installed in. The tool can't read ISO
+     files: install the game on your PC first. The tool checks whether
      your `Driv3r.exe` is the supported version, and whether files are missing or
      damaged.
   2. **Vita:** choose where the files go. For the memory card, connect the Vita
-     and switch on USB mode in VitaShell (SELECT). Wi-Fi works too, but is slower,
-     or pick a folder on the PC and copy it over yourself.
+     and switch on USB mode in VitaShell (SELECT). For Wi-Fi, allow about
+     40 minutes to an hour (estimated from a short test). Or pick a folder on the PC and copy it over yourself.
   3. **Copy:** it copies what the port needs to `data/driv3r` and checks it. Saves
      and settings already on the card stay as they are. If it is stopped, start it
      again and it goes on from there.
 - **By hand:** copy the contents of your Driv3r folder (the one with
   `Driv3r.exe`, `Cities`, `FMV`, `Territory` and so on) to
   **`ux0:data/driv3r/`**. **Include `Driv3r.exe`.** The `.dll` files are not
-  used. USB mode is much faster than FTP for the 4.8 GB.
+  used. It is 5.1 GB.
 
 ### 3. Play
 
@@ -204,20 +210,34 @@ and can be edited there.
 
 ## Known issues
 
-- Frame rate drops below 30 FPS in busy scenes, especially in Istanbul.
-- The game stands still for a moment (0.2 to 0.4 seconds) when you open the
-  pause menu or restart.
+- Frame rate: the target is 30 FPS, and most of our test drives stay close to
+  it. It dips in busy places, most of all in Nice, and in the first seconds
+  after a start.
+- Controls: while driving, a button press shows on the screen after about 0.1
+  seconds (measured on one Vita).
+- In the first bright flash of an explosion, the edge of the fire against a car
+  looks coarse. That keeps the game fluid.
+- The game stands still for a moment (0.2 to 1.6 seconds) now and then: when
+  you open the pause menu, restart, or when a mission ends.
+- The game's gamma (brightness) setting has no effect.
 - No mission has been played to its end on the Vita, so the story may stop
   somewhere. Most testing so far was in Take a Ride.
 - Long sessions have not been tested; the longest recorded one is about
-  10 minutes. Save often.
-- Standby (the power button during play) has not been tested.
-- Night drives, boats and motorbikes have hardly been tried on the Vita, or not
-  at all.
+  16 minutes. Save often.
+- Standby (the power button during play) and being arrested have not been
+  tested.
+- Dusk and night have been tried on the Vita only for a few minutes, in Miami. Boats and motorbikes have hardly
+  been tried there, or not at all.
 - PS TV has not been tested.
-- Only the one European v1.0 `Driv3r.exe` is accepted.
-- The prep tool has been tested with pretend memory cards and Wi-Fi servers on a
-  PC, not yet with a real Vita.
+- Only the European v1.0 `Driv3r.exe` is accepted, in the two forms listed under
+  [What you need](#what-you-need).
+- With the exe from the original disc, the Vita has only been tested together with
+  the updated game files. The files of a plain install have only been tried
+  briefly in a simulator on a PC (Istanbul and the start of the first four
+  missions).
+- The prep tool has copied a few files (109 MB) to a real Vita over Wi-Fi. The
+  whole game over Wi-Fi, and copying over USB, have only been tested with a
+  pretend Vita on a PC.
 - If you stop a Wi-Fi copy, one unfinished file ending in `.part` stays on the
   card until you carry on with the copy.
 - No online play.
@@ -226,12 +246,22 @@ and can be edited there.
 
 ## Reporting problems
 
-Open an [issue](https://github.com/elmnt22/vita-driv3r/issues) and attach:
+The game writes a log every time you play. You don't have to switch anything on.
 
-- `ux0:data/driv3r/log.txt`
-- `ux0:data/driv3r/crash.txt`, if the game crashed (written when the
-  kubridge plugin is installed)
-- the release version, and what you were doing when it happened
+1. **Don't start the game again yet.** Every start writes a new log over the old
+   one.
+2. In VitaShell, go to `ux0:data/driv3r/` and copy **`log.txt`** to your PC, over
+   USB or FTP. If there is a **`crash.txt`** that isn't empty, take that too. It
+   is only written when the kubridge plugin is installed.
+3. Open an [issue](https://github.com/elmnt22/vita-driv3r/issues/new/choose),
+   fill in the form and drag the files in.
+
+While you drive, the log is saved about once a minute. If something looks or
+sounds wrong but the game still runs, open the pause menu before you close the
+game, or the last minute may be missing.
+
+The log holds technical details about the game: speed, memory, and the game
+files it read. Please don't upload game files or your save folder.
 
 ---
 
@@ -247,7 +277,7 @@ Open an [issue](https://github.com/elmnt22/vita-driv3r/issues) and attach:
   (LGPL 3.0), [SceShaccCgExt](https://github.com/bythos14/SceShaccCgExt) by
   bythos14 (LGPL 2.1), [FFmpeg](https://ffmpeg.org) for the movies (LGPL 2.1 or
   later), [pthread-embedded](https://github.com/vitasdk/pthread-embedded)
-  (LGPL 2.1), math-neon by Lachlan Tychsen-Smith (MIT),
+  (changed, LGPL 2.1), math-neon by Lachlan Tychsen-Smith (MIT),
   [taiHEN](https://github.com/yifanlu/taiHEN) by yifanlu (MIT),
   [zlib](https://zlib.net) (zlib license) and
   [newlib](https://github.com/vitasdk/newlib) (BSD and similar).
