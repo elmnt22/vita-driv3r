@@ -130,7 +130,7 @@ with VitaShell. It shows up as **Driv3r** (title ID `DRVR00003`).
      damaged.
   2. **Vita:** choose where the files go. For the memory card, connect the Vita
      and switch on USB mode in VitaShell (SELECT). For Wi-Fi, allow about
-     40 minutes to an hour (estimated from a short test). Or pick a folder on the PC and copy it over yourself.
+     half an hour to an hour (28 minutes in our test). Or pick a folder on the PC and copy it over yourself.
   3. **Copy:** it copies what the port needs to `data/driv3r` and checks it. Saves
      and settings already on the card stay as they are. If it is stopped, start it
      again and it goes on from there.
@@ -231,13 +231,11 @@ and can be edited there.
 - PS TV has not been tested.
 - Only the European v1.0 `Driv3r.exe` is accepted, in the two forms listed under
   [What you need](#what-you-need).
-- With the exe from the original disc, the Vita has only been tested together with
-  the updated game files. The files of a plain install have only been tried
-  briefly in a simulator on a PC (Istanbul and the start of the first four
-  missions).
-- The prep tool has copied a few files (109 MB) to a real Vita over Wi-Fi. The
-  whole game over Wi-Fi, and copying over USB, have only been tested with a
-  pretend Vita on a PC.
+- The files of a plain install have only been tried briefly on the Vita: a few
+  minutes each in Miami, Nice and Istanbul. The missions haven't been tried there
+  with those files.
+- The prep tool has copied the whole game to a real Vita over Wi-Fi (28 minutes
+  in our test). Copying over USB has only been tested with a pretend Vita on a PC.
 - If you stop a Wi-Fi copy, one unfinished file ending in `.part` stays on the
   card until you carry on with the copy.
 - No online play.
