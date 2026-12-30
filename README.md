@@ -18,9 +18,9 @@ controls, movies and files go through new Vita code.
 > Driv3r for PC. This project is not affiliated with, authorized or endorsed
 > by Atari, Reflections Interactive or Ubisoft.
 
-> **This repository holds releases only.** If you share the port, please link to this page, so
-> people get the newest build and the right instructions. See
-> [License](#license).
+> **The port's own source code is here too**, in [source](source), under the GPL 3.0. The game's code isn't, so the
+> folder doesn't build the whole game. If you share the port, please link to this page, so people get the newest build
+> and the right instructions. See [License](#license).
 
 Disclosure: Whilst I know a bit of programming and coding, I used AI to help accelerate areas of this port that otherwise would have taken me forever. AI used was Claude Opus.
 
@@ -269,6 +269,8 @@ files it read. Please don't upload game files or your save folder.
   Interactive. All trademarks belong to their owners.
 - Port by **@tbgports**. Official downloads: <https://github.com/elmnt22>.
 - Built with [pcrecomp](https://github.com/sp00nznet/pcrecomp) by sp00nz (MIT).
+- Widescreen support ported from ThirteenAG's Driv3r fix in
+  [WidescreenFixesPack](https://github.com/ThirteenAG/WidescreenFixesPack) (GPL 3.0).
 - Libraries in the VPK:
   [vitaGL](https://github.com/Rinnegatamante/vitaGL) (changed) and
   [vitaShaRK](https://github.com/Rinnegatamante/vitaShaRK) by Rinnegatamante
@@ -294,12 +296,16 @@ Players don't need either.
 
 ## License
 
-The port's own parts are released under the
-**[PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0)**
-(see [LICENSE.md](LICENSE.md)). In plain words: you may use them for
-noncommercial purposes, such as playing at home. **Commercial use, changed
-versions and passing on copies are not allowed**; share the link to this page
-instead. The license gives no rights to the game itself.
+The port's own source code, in [source](source), is released under the
+**[GNU General Public License 3.0](LICENSE)**. In plain words: you may use, change and
+share it, also commercially, as long as you share your version's source code under the
+same license and keep the credit. [LICENSE_SCOPE.md](LICENSE_SCOPE.md) has the details.
+
+The license doesn't cover the game: its code, shaders and artwork inside the VPK belong
+to their owners and are **not** in this repository. The window of the prep tool stays
+under the [PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
+The v0.1.0-alpha downloads were packed before this change and still contain the older
+license text.
 
 Open-source libraries inside the VPK keep their own licenses, and our license
 takes away none of the rights those give you, such as changing the LGPL

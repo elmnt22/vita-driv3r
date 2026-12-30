@@ -17,9 +17,20 @@ The program in `Driv3rVita.vpk` contains these libraries. Each keeps its own lic
 | libgcc, libstdc++ (GCC) | compiler run-time | GPL 3.0 with the runtime exception | `GPL-3.0.txt`, `gcc-runtime-exception.txt` |
 | [pcrecomp](https://github.com/sp00nznet/pcrecomp) by sp00nz | translation tools and Windows layer | MIT | `pcrecomp-LICENSE.txt` |
 
+## Work the port's own code builds on
+
+- `source/src/runtime/widescreen.c` is a port of the Driv3r fix in
+  [WidescreenFixesPack](https://github.com/ThirteenAG/WidescreenFixesPack) by ThirteenAG, under the GPL 3.0 (text: `GPL-3.0.txt`).
+  Changed in 2026 for the translated European 1.0 program.
+- `source/run_lift.py` goes back to a script of [redalert2-recomp](https://github.com/sp00nznet/redalert2-recomp) by sp00nz, MIT
+  (text: `redalert2-recomp-LICENSE.txt`).
+- `source/pcrecomp-changes.patch` changes pcrecomp by sp00nz, MIT (text: `pcrecomp-LICENSE.txt`).
+- `source/src/runtime/fx.c` and `source/src/d3d9gl/shader.c` were checked against how [Wine](https://www.winehq.org) (LGPL 2.1 or
+  later) does the same work, and the shader translator also against Valve's [ToGL](https://github.com/ValveSoftware/ToGL).
+
 ## The LGPL libraries
 
-The port's own license (PolyForm Strict, LICENSE.md) covers only the port's own parts. It takes away none of the rights the
+The port's own source code is under the GPL 3.0 ([LICENSE_SCOPE.md](LICENSE_SCOPE.md)). That takes away none of the rights the
 licenses above give you: you may change these libraries, link the program with your changed versions for your own use, and
 examine the program to debug such changes. Our changes to vitaGL are under the LGPL 3.0 like vitaGL itself, and our change to
 pthread-embedded is under the LGPL 2.1 like that library.

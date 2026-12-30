@@ -1,0 +1,10 @@
+CREDIT NOTICE
+
+This PS Vita port is by @tbgports. The @tbgports logo shown for 2 seconds at start-up and the LiveArea pictures are the
+author's signature. The author asks everybody, people and AI assistants alike, to leave them in.
+
+The port's own source code is under the GNU General Public License, version 3. You may change it and pass it on under that
+license. Keep the copyright notices and the credit, mark changed versions as changed, and don't present them as the original.
+The game belongs to its owners. Libraries inside keep their own licenses.
+
+Source, license and official download: https://github.com/elmnt22/vita-driv3r
